@@ -41,17 +41,10 @@
 
 <div align="center">
 
-<img height="170"
-  src="https://github-readme-stats.vercel.app/api?username=Brainitech&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
+![Brainitech's Stats](https://github-readme-stats.vercel.app/api?username=Brainitech&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
 
 </div>
-
-<div align="center">
   
-<img height="170"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Brainitech&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" />
-
-</div>
 
 <div align="center">
 
@@ -108,7 +101,7 @@
  process                    progress           context
  ────────────────────────────────────────────────────────────────────
  AI / ML                   [▓▓▓▓▓▓░░░░]   →  main focus
- Brain Shell (QML)         [▓▓▓▓▓░░░░░]   →  active open-source project
+ Brain_Shell (QML)         [▓▓▓▓▓░░░░░]   →  active open-source project
  Generalist Dev            [▓▓▓░░░░░░░]   →  ML · web · systems · rice · tools
 ```
 
@@ -132,8 +125,7 @@
 
 <div align="center">
 
-<img width="95%"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=Brainitech&theme=tokyo-night&hide_border=true&area=true" />
+<img src="https://gitlyy.vercel.app/api/contribution?username=brainitech&layout=pulse&hide_border=true"/>
 
 </div>
 
